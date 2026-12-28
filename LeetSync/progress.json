@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "publication": {
+    "includeUnsuccessfulAttempts": false
+  },
+  "profile": {
+    "username": "Joshua_Israel",
+    "at": 1798478184063,
+    "counts": [
+      {
+        "difficulty": "All",
+        "count": 140
+      },
+      {
+        "difficulty": "Easy",
+        "count": 87
+      },
+      {
+        "difficulty": "Medium",
+        "count": 44
+      },
+      {
+        "difficulty": "Hard",
+        "count": 9
+      }
+    ]
+  },
+  "attempts": []
+}
