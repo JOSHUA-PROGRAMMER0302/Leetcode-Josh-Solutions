@@ -5,7 +5,7 @@
   },
   "profile": {
     "username": "Joshua_Israel",
-    "at": 1798564583405,
+    "at": 1798564789788,
     "counts": [
       {
         "difficulty": "All",
@@ -25,5 +25,1747 @@
       }
     ]
   },
-  "attempts": []
+  "attempts": [
+    {
+      "id": "2172399148",
+      "statusCode": 10,
+      "slug": "two-sum-ii-input-array-is-sorted",
+      "title": "Two Sum II - Input Array Is Sorted",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Two Pointers",
+        "Binary Search"
+      ],
+      "difficulty": "Medium",
+      "timestamp": 1792000485,
+      "runtime": "2 ms",
+      "memory": "48 MB"
+    },
+    {
+      "id": "2172398188",
+      "statusCode": 10,
+      "slug": "remove-duplicates-from-sorted-list",
+      "title": "Remove Duplicates from Sorted List",
+      "language": "java",
+      "topics": [
+        "Linked List"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1792000434,
+      "runtime": "0 ms",
+      "memory": "44.9 MB"
+    },
+    {
+      "id": "1946636670",
+      "statusCode": 10,
+      "slug": "design-hashmap",
+      "title": "Design HashMap",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Linked List",
+        "Design",
+        "Hash Function"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1773376522,
+      "runtime": "17 ms",
+      "memory": "55 MB"
+    },
+    {
+      "id": "1946635907",
+      "statusCode": 10,
+      "slug": "valid-sudoku",
+      "title": "Valid Sudoku",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Matrix"
+      ],
+      "difficulty": "Medium",
+      "timestamp": 1773376470,
+      "runtime": "3 ms",
+      "memory": "46.5 MB"
+    },
+    {
+      "id": "1946634426",
+      "statusCode": 10,
+      "slug": "roman-to-integer",
+      "title": "Roman to Integer",
+      "language": "java",
+      "topics": [
+        "Hash Table",
+        "Math",
+        "String"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1773376364,
+      "runtime": "5 ms",
+      "memory": "47 MB"
+    },
+    {
+      "id": "1946632632",
+      "statusCode": 10,
+      "slug": "ransom-note",
+      "title": "Ransom Note",
+      "language": "java",
+      "topics": [
+        "Hash Table",
+        "String",
+        "Counting"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1773376235,
+      "runtime": "10 ms",
+      "memory": "46.9 MB"
+    },
+    {
+      "id": "1946631463",
+      "statusCode": 10,
+      "slug": "group-anagrams",
+      "title": "Group Anagrams",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "String",
+        "Sorting"
+      ],
+      "difficulty": "Medium",
+      "timestamp": 1773376155,
+      "runtime": "7 ms",
+      "memory": "49.7 MB"
+    },
+    {
+      "id": "1946629188",
+      "statusCode": 10,
+      "slug": "valid-anagram",
+      "title": "Valid Anagram",
+      "language": "java",
+      "topics": [
+        "Hash Table",
+        "String",
+        "Sorting"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1773375996,
+      "runtime": "5 ms",
+      "memory": "44 MB"
+    },
+    {
+      "id": "1946418058",
+      "statusCode": 10,
+      "slug": "assign-cookies",
+      "title": "Assign Cookies",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Two Pointers",
+        "Greedy",
+        "Sorting",
+        "Quicksort"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1773345028,
+      "runtime": "14 ms",
+      "memory": "51.2 MB"
+    },
+    {
+      "id": "1946417724",
+      "statusCode": 10,
+      "slug": "merge-intervals",
+      "title": "Merge Intervals",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Sorting",
+        "Quicksort"
+      ],
+      "difficulty": "Medium",
+      "timestamp": 1773344993,
+      "runtime": "8 ms",
+      "memory": "49 MB"
+    },
+    {
+      "id": "1945650291",
+      "statusCode": 10,
+      "slug": "gas-station",
+      "title": "Gas Station",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Greedy"
+      ],
+      "difficulty": "Medium",
+      "timestamp": 1773291053,
+      "runtime": "2 ms",
+      "memory": "119.7 MB"
+    },
+    {
+      "id": "1945649911",
+      "statusCode": 10,
+      "slug": "non-overlapping-intervals",
+      "title": "Non-overlapping Intervals",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Dynamic Programming",
+        "Greedy",
+        "Sorting"
+      ],
+      "difficulty": "Medium",
+      "timestamp": 1773291027,
+      "runtime": "43 ms",
+      "memory": "115.8 MB"
+    },
+    {
+      "id": "1945647758",
+      "statusCode": 10,
+      "slug": "jump-game-ii",
+      "title": "Jump Game II",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Dynamic Programming",
+        "Greedy"
+      ],
+      "difficulty": "Medium",
+      "timestamp": 1773290879,
+      "runtime": "2 ms",
+      "memory": "47.5 MB"
+    },
+    {
+      "id": "1945647076",
+      "statusCode": 10,
+      "slug": "jump-game",
+      "title": "Jump Game",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Dynamic Programming",
+        "Greedy"
+      ],
+      "difficulty": "Medium",
+      "timestamp": 1773290833,
+      "runtime": "1 ms",
+      "memory": "48 MB"
+    },
+    {
+      "id": "1945641316",
+      "statusCode": 10,
+      "slug": "search-in-rotated-sorted-array",
+      "title": "Search in Rotated Sorted Array",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Binary Search"
+      ],
+      "difficulty": "Medium",
+      "timestamp": 1773290429,
+      "runtime": "0 ms",
+      "memory": "43.7 MB"
+    },
+    {
+      "id": "1945636368",
+      "statusCode": 10,
+      "slug": "find-minimum-in-rotated-sorted-array",
+      "title": "Find Minimum in Rotated Sorted Array",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Binary Search"
+      ],
+      "difficulty": "Medium",
+      "timestamp": 1773290073,
+      "runtime": "0 ms",
+      "memory": "44.1 MB"
+    },
+    {
+      "id": "1945623619",
+      "statusCode": 10,
+      "slug": "find-first-and-last-position-of-element-in-sorted-array",
+      "title": "Find First and Last Position of Element in Sorted Array",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Binary Search"
+      ],
+      "difficulty": "Medium",
+      "timestamp": 1773289148,
+      "runtime": "0 ms",
+      "memory": "48.2 MB"
+    },
+    {
+      "id": "1945244864",
+      "statusCode": 10,
+      "slug": "sqrtx",
+      "title": "Sqrt(x)",
+      "language": "java",
+      "topics": [
+        "Math",
+        "Binary Search",
+        "Newton's Method"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1773248723,
+      "runtime": "1 ms",
+      "memory": "42.7 MB"
+    },
+    {
+      "id": "1945241465",
+      "statusCode": 10,
+      "slug": "single-element-in-a-sorted-array",
+      "title": "Single Element in a Sorted Array",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Binary Search"
+      ],
+      "difficulty": "Medium",
+      "timestamp": 1773248549,
+      "runtime": "1 ms",
+      "memory": "53.1 MB"
+    },
+    {
+      "id": "1944718031",
+      "statusCode": 10,
+      "slug": "search-a-2d-matrix-ii",
+      "title": "Search a 2D Matrix II",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Binary Search",
+        "Divide and Conquer",
+        "Matrix"
+      ],
+      "difficulty": "Medium",
+      "timestamp": 1773212039,
+      "runtime": "3 ms",
+      "memory": "48.4 MB"
+    },
+    {
+      "id": "1944717451",
+      "statusCode": 10,
+      "slug": "search-a-2d-matrix",
+      "title": "Search a 2D Matrix",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Binary Search",
+        "Matrix"
+      ],
+      "difficulty": "Medium",
+      "timestamp": 1773212002,
+      "runtime": "0 ms",
+      "memory": "43.9 MB"
+    },
+    {
+      "id": "1944716809",
+      "statusCode": 10,
+      "slug": "search-insert-position",
+      "title": "Search Insert Position",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Binary Search"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1773211957,
+      "runtime": "0 ms",
+      "memory": "45.1 MB"
+    },
+    {
+      "id": "1944592101",
+      "statusCode": 10,
+      "slug": "binary-search",
+      "title": "Binary Search",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Binary Search"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1773204472,
+      "runtime": "0 ms",
+      "memory": "48.4 MB"
+    },
+    {
+      "id": "1944586532",
+      "statusCode": 10,
+      "slug": "maximum-product-of-two-elements-in-an-array",
+      "title": "Maximum Product of Two Elements in an Array",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Sorting",
+        "Heap (Priority Queue)"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1773204133,
+      "runtime": "0 ms",
+      "memory": "44.3 MB"
+    },
+    {
+      "id": "1943511591",
+      "statusCode": 10,
+      "slug": "sort-an-array",
+      "title": "Sort an Array",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Divide and Conquer",
+        "Sorting",
+        "Heap (Priority Queue)",
+        "Merge Sort",
+        "Bucket Sort",
+        "Radix Sort",
+        "Counting Sort"
+      ],
+      "difficulty": "Medium",
+      "timestamp": 1773116856,
+      "runtime": "30 ms",
+      "memory": "82.2 MB"
+    },
+    {
+      "id": "1943506129",
+      "statusCode": 10,
+      "slug": "height-checker",
+      "title": "Height Checker",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Sorting",
+        "Counting Sort",
+        "Bubble Sort"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1773116492,
+      "runtime": "5 ms",
+      "memory": "43.3 MB"
+    },
+    {
+      "id": "1942766162",
+      "statusCode": 10,
+      "slug": "sort-the-people",
+      "title": "Sort the People",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "String",
+        "Sorting"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1773053489,
+      "runtime": "11 ms",
+      "memory": "45.8 MB"
+    },
+    {
+      "id": "1942765395",
+      "statusCode": 10,
+      "slug": "relative-sort-array",
+      "title": "Relative Sort Array",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Sorting",
+        "Counting Sort",
+        "Quicksort",
+        "Bubble Sort"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1773053425,
+      "runtime": "0 ms",
+      "memory": "43.6 MB"
+    },
+    {
+      "id": "1942689202",
+      "statusCode": 10,
+      "slug": "sort-array-by-parity",
+      "title": "Sort Array By Parity",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Two Pointers",
+        "Sorting"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1773047832,
+      "runtime": "0 ms",
+      "memory": "46.9 MB"
+    },
+    {
+      "id": "1942688212",
+      "statusCode": 10,
+      "slug": "third-maximum-number",
+      "title": "Third Maximum Number",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Sorting"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1773047769,
+      "runtime": "4 ms",
+      "memory": "45 MB"
+    },
+    {
+      "id": "1942687533",
+      "statusCode": 10,
+      "slug": "third-maximum-number",
+      "title": "Third Maximum Number",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Sorting"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1773047722,
+      "runtime": "4 ms",
+      "memory": "45.2 MB"
+    },
+    {
+      "id": "1926152092",
+      "statusCode": 10,
+      "slug": "reverse-bits",
+      "title": "Reverse Bits",
+      "language": "java",
+      "topics": [
+        "Divide and Conquer",
+        "Bit Manipulation"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771664148,
+      "runtime": "1 ms",
+      "memory": "42.8 MB"
+    },
+    {
+      "id": "1926151858",
+      "statusCode": 10,
+      "slug": "binary-number-with-alternating-bits",
+      "title": "Binary Number with Alternating Bits",
+      "language": "java",
+      "topics": [
+        "Bit Manipulation"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771664129,
+      "runtime": "0 ms",
+      "memory": "42.2 MB"
+    },
+    {
+      "id": "1926151644",
+      "statusCode": 10,
+      "slug": "prime-number-of-set-bits-in-binary-representation",
+      "title": "Prime Number of Set Bits in Binary Representation",
+      "language": "java",
+      "topics": [
+        "Math",
+        "Bit Manipulation",
+        "Primality Test"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771664111,
+      "runtime": "8 ms",
+      "memory": "42.5 MB"
+    },
+    {
+      "id": "1926149804",
+      "statusCode": 10,
+      "slug": "number-of-1-bits",
+      "title": "Number of 1 Bits",
+      "language": "java",
+      "topics": [
+        "Divide and Conquer",
+        "Bit Manipulation"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771663967,
+      "runtime": "0 ms",
+      "memory": "42.4 MB"
+    },
+    {
+      "id": "1926148883",
+      "statusCode": 10,
+      "slug": "number-complement",
+      "title": "Number Complement",
+      "language": "java",
+      "topics": [
+        "Bit Manipulation"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771663896,
+      "runtime": "0 ms",
+      "memory": "42.1 MB"
+    },
+    {
+      "id": "1926148680",
+      "statusCode": 10,
+      "slug": "power-of-two",
+      "title": "Power of Two",
+      "language": "java",
+      "topics": [
+        "Math",
+        "Bit Manipulation",
+        "Recursion"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771663879,
+      "runtime": "1 ms",
+      "memory": "42.9 MB"
+    },
+    {
+      "id": "1925623751",
+      "statusCode": 10,
+      "slug": "reverse-words-in-a-string",
+      "title": "Reverse Words in a String",
+      "language": "java",
+      "topics": [
+        "Two Pointers",
+        "String"
+      ],
+      "difficulty": "Medium",
+      "timestamp": 1771609325,
+      "runtime": "4 ms",
+      "memory": "44 MB"
+    },
+    {
+      "id": "1925623387",
+      "statusCode": 10,
+      "slug": "detect-capital",
+      "title": "Detect Capital",
+      "language": "java",
+      "topics": [
+        "String"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771609305,
+      "runtime": "0 ms",
+      "memory": "43.1 MB"
+    },
+    {
+      "id": "1925024017",
+      "statusCode": 10,
+      "slug": "reverse-words-in-a-string-iii",
+      "title": "Reverse Words in a String III",
+      "language": "java",
+      "topics": [
+        "Two Pointers",
+        "String"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771564353,
+      "runtime": "4 ms",
+      "memory": "46.9 MB"
+    },
+    {
+      "id": "1925022828",
+      "statusCode": 10,
+      "slug": "reverse-vowels-of-a-string",
+      "title": "Reverse Vowels of a String",
+      "language": "java",
+      "topics": [
+        "Two Pointers",
+        "String"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771564274,
+      "runtime": "2 ms",
+      "memory": "46.6 MB"
+    },
+    {
+      "id": "1925022087",
+      "statusCode": 10,
+      "slug": "reverse-string",
+      "title": "Reverse String",
+      "language": "java",
+      "topics": [
+        "Two Pointers",
+        "String"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771564227,
+      "runtime": "0 ms",
+      "memory": "48.3 MB"
+    },
+    {
+      "id": "1925017912",
+      "statusCode": 10,
+      "slug": "isomorphic-strings",
+      "title": "Isomorphic Strings",
+      "language": "java",
+      "topics": [
+        "Hash Table",
+        "String"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771563948,
+      "runtime": "17 ms",
+      "memory": "43.9 MB"
+    },
+    {
+      "id": "1924742161",
+      "statusCode": 10,
+      "slug": "valid-palindrome",
+      "title": "Valid Palindrome",
+      "language": "java",
+      "topics": [
+        "Two Pointers",
+        "String"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771528128,
+      "runtime": "14 ms",
+      "memory": "46.6 MB"
+    },
+    {
+      "id": "1924741999",
+      "statusCode": 10,
+      "slug": "valid-palindrome",
+      "title": "Valid Palindrome",
+      "language": "java",
+      "topics": [
+        "Two Pointers",
+        "String"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771528115,
+      "runtime": "14 ms",
+      "memory": "46.3 MB"
+    },
+    {
+      "id": "1924741286",
+      "statusCode": 10,
+      "slug": "to-lower-case",
+      "title": "To Lower Case",
+      "language": "java",
+      "topics": [
+        "String"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771528061,
+      "runtime": "0 ms",
+      "memory": "42.9 MB"
+    },
+    {
+      "id": "1924741196",
+      "statusCode": 10,
+      "slug": "to-lower-case",
+      "title": "To Lower Case",
+      "language": "java",
+      "topics": [
+        "String"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771528054,
+      "runtime": "0 ms",
+      "memory": "42.9 MB"
+    },
+    {
+      "id": "1923965291",
+      "statusCode": 10,
+      "slug": "single-number",
+      "title": "Single Number",
+      "language": "python3",
+      "topics": [
+        "Array",
+        "Bit Manipulation"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771477511,
+      "runtime": "3 ms",
+      "memory": "21.2 MB"
+    },
+    {
+      "id": "1923912345",
+      "statusCode": 10,
+      "slug": "valid-anagram",
+      "title": "Valid Anagram",
+      "language": "java",
+      "topics": [
+        "Hash Table",
+        "String",
+        "Sorting"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771474181,
+      "runtime": "6 ms",
+      "memory": "44.5 MB"
+    },
+    {
+      "id": "1923911671",
+      "statusCode": 10,
+      "slug": "first-letter-to-appear-twice",
+      "title": "First Letter to Appear Twice",
+      "language": "java",
+      "topics": [
+        "Hash Table",
+        "String",
+        "Bit Manipulation",
+        "Counting"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771474134,
+      "runtime": "1 ms",
+      "memory": "42.8 MB"
+    },
+    {
+      "id": "1923910498",
+      "statusCode": 10,
+      "slug": "maximum-number-of-words-found-in-sentences",
+      "title": "Maximum Number of Words Found in Sentences",
+      "language": "java",
+      "topics": [
+        "Array",
+        "String"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771474046,
+      "runtime": "15 ms",
+      "memory": "48.4 MB"
+    },
+    {
+      "id": "1923909788",
+      "statusCode": 10,
+      "slug": "truncate-sentence",
+      "title": "Truncate Sentence",
+      "language": "java",
+      "topics": [
+        "Array",
+        "String"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771474000,
+      "runtime": "1 ms",
+      "memory": "43.3 MB"
+    },
+    {
+      "id": "1923908936",
+      "statusCode": 10,
+      "slug": "length-of-last-word",
+      "title": "Length of Last Word",
+      "language": "java",
+      "topics": [
+        "String"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771473937,
+      "runtime": "0 ms",
+      "memory": "43.2 MB"
+    },
+    {
+      "id": "1923907878",
+      "statusCode": 10,
+      "slug": "permutation-difference-between-two-strings",
+      "title": "Permutation Difference between Two Strings",
+      "language": "java",
+      "topics": [
+        "Hash Table",
+        "String"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771473856,
+      "runtime": "3 ms",
+      "memory": "45.3 MB"
+    },
+    {
+      "id": "1923905610",
+      "statusCode": 10,
+      "slug": "find-the-difference",
+      "title": "Find the Difference",
+      "language": "java",
+      "topics": [
+        "Hash Table",
+        "String",
+        "Bit Manipulation",
+        "Sorting"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771473683,
+      "runtime": "1 ms",
+      "memory": "43.2 MB"
+    },
+    {
+      "id": "1923904928",
+      "statusCode": 10,
+      "slug": "rotate-string",
+      "title": "Rotate String",
+      "language": "java",
+      "topics": [
+        "String",
+        "String Matching"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771473631,
+      "runtime": "0 ms",
+      "memory": "42.8 MB"
+    },
+    {
+      "id": "1923661392",
+      "statusCode": 10,
+      "slug": "lucky-numbers-in-a-matrix",
+      "title": "Lucky Numbers in a Matrix",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Matrix"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771441571,
+      "runtime": "4 ms",
+      "memory": "47.1 MB"
+    },
+    {
+      "id": "1923661187",
+      "statusCode": 10,
+      "slug": "transpose-matrix",
+      "title": "Transpose Matrix",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Matrix",
+        "Simulation"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771441556,
+      "runtime": "0 ms",
+      "memory": "46.6 MB"
+    },
+    {
+      "id": "1923067445",
+      "statusCode": 10,
+      "slug": "reshape-the-matrix",
+      "title": "Reshape the Matrix",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Matrix",
+        "Simulation"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771404687,
+      "runtime": "1 ms",
+      "memory": "47.2 MB"
+    },
+    {
+      "id": "1922814360",
+      "statusCode": 10,
+      "slug": "find-winner-on-a-tic-tac-toe-game",
+      "title": "Find Winner on a Tic Tac Toe Game",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Matrix",
+        "Simulation"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771388950,
+      "runtime": "0 ms",
+      "memory": "42.8 MB"
+    },
+    {
+      "id": "1922812979",
+      "statusCode": 10,
+      "slug": "available-captures-for-rook",
+      "title": "Available Captures for Rook",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Matrix",
+        "Simulation"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771388869,
+      "runtime": "0 ms",
+      "memory": "42.7 MB"
+    },
+    {
+      "id": "1922810178",
+      "statusCode": 10,
+      "slug": "rotate-image",
+      "title": "Rotate Image",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Math",
+        "Matrix"
+      ],
+      "difficulty": "Medium",
+      "timestamp": 1771388692,
+      "runtime": "0 ms",
+      "memory": "44.1 MB"
+    },
+    {
+      "id": "1922809506",
+      "statusCode": 10,
+      "slug": "reshape-the-matrix",
+      "title": "Reshape the Matrix",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Matrix",
+        "Simulation"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771388648,
+      "runtime": "0 ms",
+      "memory": "47.6 MB"
+    },
+    {
+      "id": "1922808304",
+      "statusCode": 10,
+      "slug": "toeplitz-matrix",
+      "title": "Toeplitz Matrix",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Matrix"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771388572,
+      "runtime": "2 ms",
+      "memory": "46.4 MB"
+    },
+    {
+      "id": "1922807494",
+      "statusCode": 10,
+      "slug": "check-if-matrix-is-x-matrix",
+      "title": "Check if Matrix Is X-Matrix",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Matrix"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771388521,
+      "runtime": "2 ms",
+      "memory": "47.4 MB"
+    },
+    {
+      "id": "1922806190",
+      "statusCode": 10,
+      "slug": "matrix-diagonal-sum",
+      "title": "Matrix Diagonal Sum",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Matrix"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771388439,
+      "runtime": "0 ms",
+      "memory": "46.2 MB"
+    },
+    {
+      "id": "1922805230",
+      "statusCode": 10,
+      "slug": "richest-customer-wealth",
+      "title": "Richest Customer Wealth",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Matrix"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771388377,
+      "runtime": "0 ms",
+      "memory": "44.6 MB"
+    },
+    {
+      "id": "1921694541",
+      "statusCode": 10,
+      "slug": "count-primes",
+      "title": "Count Primes",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Math",
+        "Enumeration",
+        "Number Theory",
+        "Primality Test",
+        "Sieve Theory",
+        "Prime Number Sieve"
+      ],
+      "difficulty": "Medium",
+      "timestamp": 1771301330,
+      "runtime": "88 ms",
+      "memory": "51.3 MB"
+    },
+    {
+      "id": "1921693979",
+      "statusCode": 10,
+      "slug": "find-numbers-with-even-number-of-digits",
+      "title": "Find Numbers with Even Number of Digits",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Math"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771301285,
+      "runtime": "2 ms",
+      "memory": "45.5 MB"
+    },
+    {
+      "id": "1921693218",
+      "statusCode": 10,
+      "slug": "minimum-common-value",
+      "title": "Minimum Common Value",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Two Pointers",
+        "Binary Search"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771301226,
+      "runtime": "1 ms",
+      "memory": "80.7 MB"
+    },
+    {
+      "id": "1921692361",
+      "statusCode": 10,
+      "slug": "intersection-of-two-arrays-ii",
+      "title": "Intersection of Two Arrays II",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Two Pointers",
+        "Binary Search",
+        "Sorting"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771301164,
+      "runtime": "3 ms",
+      "memory": "44.9 MB"
+    },
+    {
+      "id": "1921691201",
+      "statusCode": 10,
+      "slug": "intersection-of-two-arrays",
+      "title": "Intersection of Two Arrays",
+      "language": "python3",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Two Pointers",
+        "Binary Search",
+        "Sorting"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771301077,
+      "runtime": "2 ms",
+      "memory": "19.4 MB"
+    },
+    {
+      "id": "1921690435",
+      "statusCode": 10,
+      "slug": "shuffle-the-array",
+      "title": "Shuffle the Array",
+      "language": "python3",
+      "topics": [
+        "Array"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771301019,
+      "runtime": "67 ms",
+      "memory": "19.3 MB"
+    },
+    {
+      "id": "1921689524",
+      "statusCode": 10,
+      "slug": "concatenation-of-array",
+      "title": "Concatenation of Array",
+      "language": "golang",
+      "topics": [
+        "Array",
+        "Simulation"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771300945,
+      "runtime": "4 ms",
+      "memory": "7.6 MB"
+    },
+    {
+      "id": "1921688244",
+      "statusCode": 10,
+      "slug": "remove-duplicates-from-sorted-array",
+      "title": "Remove Duplicates from Sorted Array",
+      "language": "python3",
+      "topics": [
+        "Array",
+        "Two Pointers"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771300844,
+      "runtime": "3 ms",
+      "memory": "20.6 MB"
+    },
+    {
+      "id": "1921687143",
+      "statusCode": 10,
+      "slug": "remove-element",
+      "title": "Remove Element",
+      "language": "python3",
+      "topics": [
+        "Array",
+        "Two Pointers"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771300756,
+      "runtime": "0 ms",
+      "memory": "19.5 MB"
+    },
+    {
+      "id": "1921683062",
+      "statusCode": 10,
+      "slug": "duplicate-zeros",
+      "title": "Duplicate Zeros",
+      "language": "python3",
+      "topics": [
+        "Array",
+        "Two Pointers"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771300412,
+      "runtime": "2 ms",
+      "memory": "19.4 MB"
+    },
+    {
+      "id": "1920761773",
+      "statusCode": 10,
+      "slug": "move-zeroes",
+      "title": "Move Zeroes",
+      "language": "python3",
+      "topics": [
+        "Array",
+        "Two Pointers"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771225406,
+      "runtime": "7 ms",
+      "memory": "20.7 MB"
+    },
+    {
+      "id": "1920759297",
+      "statusCode": 10,
+      "slug": "valid-mountain-array",
+      "title": "Valid Mountain Array",
+      "language": "java",
+      "topics": [
+        "Array"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771225235,
+      "runtime": "2 ms",
+      "memory": "47.3 MB"
+    },
+    {
+      "id": "1920749038",
+      "statusCode": 10,
+      "slug": "replace-elements-with-greatest-element-on-right-side",
+      "title": "Replace Elements with Greatest Element on Right Side",
+      "language": "java",
+      "topics": [
+        "Array"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771224575,
+      "runtime": "2 ms",
+      "memory": "49 MB"
+    },
+    {
+      "id": "1920747440",
+      "statusCode": 10,
+      "slug": "running-sum-of-1d-array",
+      "title": "Running Sum of 1d Array",
+      "language": "python3",
+      "topics": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771224478,
+      "runtime": "0 ms",
+      "memory": "19.3 MB"
+    },
+    {
+      "id": "1920746143",
+      "statusCode": 10,
+      "slug": "missing-number",
+      "title": "Missing Number",
+      "language": "python3",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Math",
+        "Binary Search",
+        "Bit Manipulation",
+        "Sorting"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771224401,
+      "runtime": "1 ms",
+      "memory": "20.5 MB"
+    },
+    {
+      "id": "1920744316",
+      "statusCode": 10,
+      "slug": "check-if-n-and-its-double-exist",
+      "title": "Check If N and Its Double Exist",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Two Pointers",
+        "Binary Search",
+        "Sorting"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771224287,
+      "runtime": "2 ms",
+      "memory": "44.9 MB"
+    },
+    {
+      "id": "1920742619",
+      "statusCode": 10,
+      "slug": "single-number",
+      "title": "Single Number",
+      "language": "python3",
+      "topics": [
+        "Array",
+        "Bit Manipulation"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771224178,
+      "runtime": "1 ms",
+      "memory": "21 MB"
+    },
+    {
+      "id": "1920649477",
+      "statusCode": 10,
+      "slug": "two-sum",
+      "title": "Two Sum",
+      "language": "python",
+      "topics": [
+        "Array",
+        "Hash Table"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771218059,
+      "runtime": "2119 ms",
+      "memory": "13.6 MB"
+    },
+    {
+      "id": "1920647893",
+      "statusCode": 10,
+      "slug": "two-sum",
+      "title": "Two Sum",
+      "language": "python",
+      "topics": [
+        "Array",
+        "Hash Table"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1771217956,
+      "runtime": "2179 ms",
+      "memory": "13.5 MB"
+    },
+    {
+      "id": "1803128506",
+      "statusCode": 10,
+      "slug": "power-of-four",
+      "title": "Power of Four",
+      "language": "java",
+      "topics": [
+        "Math",
+        "Bit Manipulation",
+        "Recursion"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1760597766,
+      "runtime": "0 ms",
+      "memory": "41.2 MB"
+    },
+    {
+      "id": "1803107637",
+      "statusCode": 10,
+      "slug": "power-of-three",
+      "title": "Power of Three",
+      "language": "java",
+      "topics": [
+        "Math",
+        "Recursion"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1760596116,
+      "runtime": "8 ms",
+      "memory": "45 MB"
+    },
+    {
+      "id": "1803104009",
+      "statusCode": 10,
+      "slug": "power-of-two",
+      "title": "Power of Two",
+      "language": "java",
+      "topics": [
+        "Math",
+        "Bit Manipulation",
+        "Recursion"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1760595839,
+      "runtime": "0 ms",
+      "memory": "40.9 MB"
+    },
+    {
+      "id": "1803040546",
+      "statusCode": 10,
+      "slug": "find-the-duplicate-number",
+      "title": "Find the Duplicate Number",
+      "language": "java",
+      "topics": [
+        "Array",
+        "Two Pointers",
+        "Binary Search",
+        "Bit Manipulation",
+        "Pigeonhole Principle",
+        "Floyd's Cycle Finding Algorithm"
+      ],
+      "difficulty": "Medium",
+      "timestamp": 1760590946,
+      "runtime": "4 ms",
+      "memory": "58.2 MB"
+    },
+    {
+      "id": "1803030973",
+      "statusCode": 10,
+      "slug": "perfect-number",
+      "title": "Perfect Number",
+      "language": "java",
+      "topics": [
+        "Math"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1760590244,
+      "runtime": "1 ms",
+      "memory": "40.2 MB"
+    },
+    {
+      "id": "1802308166",
+      "statusCode": 10,
+      "slug": "water-bottles",
+      "title": "Water Bottles",
+      "language": "java",
+      "topics": [
+        "Math",
+        "Simulation"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1760524394,
+      "runtime": "0 ms",
+      "memory": "40.4 MB"
+    },
+    {
+      "id": "1802278890",
+      "statusCode": 10,
+      "slug": "ugly-number",
+      "title": "Ugly Number",
+      "language": "java",
+      "topics": [
+        "Math"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1760521799,
+      "runtime": "0 ms",
+      "memory": "40.3 MB"
+    },
+    {
+      "id": "1802278389",
+      "statusCode": 10,
+      "slug": "ugly-number",
+      "title": "Ugly Number",
+      "language": "java",
+      "topics": [
+        "Math"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1760521760,
+      "runtime": "0 ms",
+      "memory": "40.7 MB"
+    },
+    {
+      "id": "1802263660",
+      "statusCode": 10,
+      "slug": "climbing-stairs",
+      "title": "Climbing Stairs",
+      "language": "java",
+      "topics": [
+        "Math",
+        "Dynamic Programming",
+        "Memoization"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1760520481,
+      "runtime": "0 ms",
+      "memory": "40.3 MB"
+    },
+    {
+      "id": "1802258673",
+      "statusCode": 10,
+      "slug": "fibonacci-number",
+      "title": "Fibonacci Number",
+      "language": "java",
+      "topics": [
+        "Math",
+        "Dynamic Programming",
+        "Recursion",
+        "Memoization"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1760520047,
+      "runtime": "9 ms",
+      "memory": "40.3 MB"
+    },
+    {
+      "id": "1802250500",
+      "statusCode": 10,
+      "slug": "fibonacci-number",
+      "title": "Fibonacci Number",
+      "language": "java",
+      "topics": [
+        "Math",
+        "Dynamic Programming",
+        "Recursion",
+        "Memoization"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1760519359,
+      "runtime": "0 ms",
+      "memory": "40.3 MB"
+    },
+    {
+      "id": "1802247902",
+      "statusCode": 10,
+      "slug": "fibonacci-number",
+      "title": "Fibonacci Number",
+      "language": "java",
+      "topics": [
+        "Math",
+        "Dynamic Programming",
+        "Recursion",
+        "Memoization"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1760519127,
+      "runtime": "0 ms",
+      "memory": "40.4 MB"
+    },
+    {
+      "id": "1802237982",
+      "statusCode": 10,
+      "slug": "three-divisors",
+      "title": "Three Divisors",
+      "language": "java",
+      "topics": [
+        "Math",
+        "Enumeration",
+        "Number Theory",
+        "Prime Factorization",
+        "Sieve Theory"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1760518303,
+      "runtime": "1 ms",
+      "memory": "40.6 MB"
+    },
+    {
+      "id": "1802153914",
+      "statusCode": 10,
+      "slug": "subtract-the-product-and-sum-of-digits-of-an-integer",
+      "title": "Subtract the Product and Sum of Digits of an Integer",
+      "language": "java",
+      "topics": [
+        "Math"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1760510468,
+      "runtime": "0 ms",
+      "memory": "40.1 MB"
+    },
+    {
+      "id": "1802153277",
+      "statusCode": 10,
+      "slug": "subtract-the-product-and-sum-of-digits-of-an-integer",
+      "title": "Subtract the Product and Sum of Digits of an Integer",
+      "language": "cpp",
+      "topics": [
+        "Math"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1760510418,
+      "runtime": "0 ms",
+      "memory": "7.7 MB"
+    },
+    {
+      "id": "1802137374",
+      "statusCode": 10,
+      "slug": "count-operations-to-obtain-zero",
+      "title": "Count Operations to Obtain Zero",
+      "language": "java",
+      "topics": [
+        "Math",
+        "Simulation"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1760509286,
+      "runtime": "1 ms",
+      "memory": "40.9 MB"
+    },
+    {
+      "id": "1802126936",
+      "statusCode": 10,
+      "slug": "number-of-steps-to-reduce-a-number-to-zero",
+      "title": "Number of Steps to Reduce a Number to Zero",
+      "language": "java",
+      "topics": [
+        "Math",
+        "Bit Manipulation"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1760508574,
+      "runtime": "0 ms",
+      "memory": "40.3 MB"
+    },
+    {
+      "id": "1802099755",
+      "statusCode": 10,
+      "slug": "palindrome-number",
+      "title": "Palindrome Number",
+      "language": "java",
+      "topics": [
+        "Math"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1760506595,
+      "runtime": "4 ms",
+      "memory": "44 MB"
+    },
+    {
+      "id": "1802030128",
+      "statusCode": 10,
+      "slug": "reverse-integer",
+      "title": "Reverse Integer",
+      "language": "java",
+      "topics": [
+        "Math"
+      ],
+      "difficulty": "Medium",
+      "timestamp": 1760501579,
+      "runtime": "1 ms",
+      "memory": "40.8 MB"
+    },
+    {
+      "id": "1801217638",
+      "statusCode": 10,
+      "slug": "account-balance-after-rounded-purchase",
+      "title": "Account Balance After Rounded Purchase",
+      "language": "java",
+      "topics": [
+        "Math"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1760433534,
+      "runtime": "0 ms",
+      "memory": "40.2 MB"
+    },
+    {
+      "id": "1801208737",
+      "statusCode": 10,
+      "slug": "account-balance-after-rounded-purchase",
+      "title": "Account Balance After Rounded Purchase",
+      "language": "java",
+      "topics": [
+        "Math"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1760432828,
+      "runtime": "0 ms",
+      "memory": "40.4 MB"
+    },
+    {
+      "id": "1800986702",
+      "statusCode": 10,
+      "slug": "add-digits",
+      "title": "Add Digits",
+      "language": "java",
+      "topics": [
+        "Math",
+        "Simulation",
+        "Number Theory"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1760415981,
+      "runtime": "0 ms",
+      "memory": "40.9 MB"
+    },
+    {
+      "id": "1800980104",
+      "statusCode": 10,
+      "slug": "add-digits",
+      "title": "Add Digits",
+      "language": "java",
+      "topics": [
+        "Math",
+        "Simulation",
+        "Number Theory"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1760415488,
+      "runtime": "0 ms",
+      "memory": "40.9 MB"
+    },
+    {
+      "id": "1800978391",
+      "statusCode": 10,
+      "slug": "add-digits",
+      "title": "Add Digits",
+      "language": "java",
+      "topics": [
+        "Math",
+        "Simulation",
+        "Number Theory"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1760415350,
+      "runtime": "0 ms",
+      "memory": "41 MB"
+    },
+    {
+      "id": "1800225690",
+      "statusCode": 10,
+      "slug": "nim-game",
+      "title": "Nim Game",
+      "language": "java",
+      "topics": [
+        "Math",
+        "Brainteaser",
+        "Minimax",
+        "Game Theory",
+        "Nim Game",
+        "Impartial Game"
+      ],
+      "difficulty": "Easy",
+      "timestamp": 1760353337,
+      "runtime": "0 ms",
+      "memory": "40 MB"
+    }
+  ]
 }
