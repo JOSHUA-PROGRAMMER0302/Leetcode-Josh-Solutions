@@ -163,6 +163,7 @@ Full submission metadata: [progress.json](LeetSync/progress.json). Source files 
 ## Array
 |  |
 | ------- |
+| [0485-max-consecutive-ones](https://github.com/JOSHUA-PROGRAMMER0302/Leetcode-Josh-Solutions/tree/master/0485-max-consecutive-ones) |
 | [1480-running-sum-of-1d-array](https://github.com/JOSHUA-PROGRAMMER0302/Leetcode-Josh-Solutions/tree/master/1480-running-sum-of-1d-array) |
 ## Prefix Sum
 |  |
