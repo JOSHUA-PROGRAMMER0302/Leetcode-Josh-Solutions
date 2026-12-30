@@ -164,6 +164,7 @@ Full submission metadata: [progress.json](LeetSync/progress.json). Source files 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/JOSHUA-PROGRAMMER0302/Leetcode-Josh-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0283-move-zeroes](https://github.com/JOSHUA-PROGRAMMER0302/Leetcode-Josh-Solutions/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/JOSHUA-PROGRAMMER0302/Leetcode-Josh-Solutions/tree/master/0485-max-consecutive-ones) |
 | [1480-running-sum-of-1d-array](https://github.com/JOSHUA-PROGRAMMER0302/Leetcode-Josh-Solutions/tree/master/1480-running-sum-of-1d-array) |
 ## Prefix Sum
@@ -174,4 +175,5 @@ Full submission metadata: [progress.json](LeetSync/progress.json). Source files 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/JOSHUA-PROGRAMMER0302/Leetcode-Josh-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0283-move-zeroes](https://github.com/JOSHUA-PROGRAMMER0302/Leetcode-Josh-Solutions/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
