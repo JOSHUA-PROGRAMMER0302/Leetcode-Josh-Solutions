@@ -157,3 +157,15 @@ I'm creating this to track my leetcode problem solving , while i learn and under
 Full submission metadata: [progress.json](LeetSync/progress.json). Source files are saved from captured submissions and optional historical-code imports.
 
 <!-- LEETSYNC:END -->
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/JOSHUA-PROGRAMMER0302/Leetcode-Josh-Solutions/tree/master/1480-running-sum-of-1d-array) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/JOSHUA-PROGRAMMER0302/Leetcode-Josh-Solutions/tree/master/1480-running-sum-of-1d-array) |
+<!---LeetCode Topics End-->
